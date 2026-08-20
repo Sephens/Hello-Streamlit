@@ -1,3 +1,15 @@
 import streamlit as st
 
-st.title("Hello, World!")
+st.set_page_config(page_title="Hello, Steve!", page_icon="👋", layout="centered")
+
+st.markdown(
+    """
+    <h1 style='text-align: center; color: #FF4B4B;'>
+        👋 Hello, My Name is Steve.
+    </h1>
+    <p style='text-align: center; color: gray; font-size: 1.1rem;'>
+        Welcome to my first Streamlit app!
+    </p>
+    """,
+    unsafe_allow_html=True,
+)
