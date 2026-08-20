@@ -10,6 +10,10 @@ st.markdown(
     <p style='text-align: center; color: gray; font-size: 1.1rem;'>
         Welcome to my first Streamlit app!
     </p>
+    
+    <p style='text-align: center; color: gray; font-size: 1.1rem;'>
+        This is my first Day using Streamlit
+    </p>
     """,
     unsafe_allow_html=True,
 )
